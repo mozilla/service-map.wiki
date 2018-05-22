@@ -8,7 +8,11 @@ service-map uses an RDS database to manage API keys, you can obtain the necessar
 
 **How to add API keys in service-map?**
 
+Generate a new random key
+
 `ruby -rsecurerandom -e "puts SecureRandom.hex(30)"`
+
+Insert it into the apikeys table with a keyid + 1 of the highest key
 
 `INSERT INTO apikey VALUES  (INSERT_KEYID, 'INSERT_USERNAME', crypt('INSERT_API_TOKEN', gen_salt('bf', 8)), 't', 'f', 'f', 'f');`
 
