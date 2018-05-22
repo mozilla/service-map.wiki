@@ -9,7 +9,7 @@ service-map uses an RDS database to manage API keys, you can obtain the necessar
 **How to add API keys in service-map?**
 
 `ruby -rsecurerandom -e "puts SecureRandom.hex(30)"`
-`INSERT INTO apikey VALUES  (6, 'INSERT_USERNAME', crypt('INSERT_API_TOKEN', gen_salt('bf', 8)), 't', 'f', 'f', 'f');`
+`INSERT INTO apikey VALUES  (INSERT_KEYID, 'INSERT_USERNAME', crypt('INSERT_API_TOKEN', gen_salt('bf', 8)), 't', 'f', 'f', 'f');`
 
 **How to delete API key in service-map?**
 
